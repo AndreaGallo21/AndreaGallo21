@@ -1,72 +1,140 @@
-# <p align="center">💫 About Me</p>
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb7c5&height=220&section=header&text=Andrea%20G.&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=58&descSize=20" width="100%" />
+</p>
 
-**Software Engineering student, currently in my 8th term**. I am dedicated to building robust, scalable technological solutions, with a strong focus on integrating system development and data analysis. My professional approach centers on creating software that delivers real value through **Business Intelligence** and the optimization of complex processes.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=FF69B4&center=true&vCenter=true&width=650&lines=🌸+Software+Engineering+Student+(8th+term);📊+Passionate+about+Data+%26+Artificial+Intelligence;🤖+Turning+data+into+decisions;🚀+Building+scalable+data-driven+solutions" alt="Typing SVG" />
+  </a>
+</p>
 
-I am currently deepening my knowledge in backend architectures, database management, and designing data-driven solutions for various sectors. My goal is to consolidate my technical skills while maintaining high academic performance and applying agile methodologies in every project I develop. I am passionate about learning new technologies, including **Java, Python**, and data visualization tools.
+<p align="center">
+  <img src="./assets/sakura.gif" width="300" alt="Sakura petals" />
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/andrea-g-97b289287" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a> 
-  &nbsp;
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
   <a href="mailto:andreagv2105@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
 
 ---
 
-# 💻 Tech Stack
+## 🌸 About Me
+
+Hi! I'm a **Software Engineering student (8th term)** with a deep passion for **Data and Artificial Intelligence**. I love turning raw data into insights, and insights into real decisions.
+
+I build software that creates value through **Business Intelligence**, data analysis and the optimization of complex processes, always applying agile methodologies.
+
+- 🔭 **Currently learning:** Machine Learning, Deep Learning & Data Visualization
+- 🏗️ **Currently working on:** Backend architectures and data-driven solutions
+- 🎯 **Career goal:** Data Analyst → Data Scientist / AI Engineer
+- 🌱 **Next on my list:** MLOps, NLP and LLM-based applications
+- 💬 **Ask me about:** Python, SQL, BI dashboards, Java backend
+
+---
+
+## 💻 Tech Stack
+
+### 🧠 Data Science, AI & BI
+<p align="left">
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=plotly&logoColor=black" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
+
+### 🗄️ Databases
+<p align="left">
+  <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/postgres-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+</p>
 
 ### 🚀 Languages & Frameworks
 <p align="left">
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
-</p>
-
-### 📊 Data Science & BI
-<p align="left">
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" />
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" />
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+  <img src="https://img.shields.io/badge/c%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/javascript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/react-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/php-777BB4?style=for-the-badge&logo=php&logoColor=white" />
 </p>
 
 ### 🛠️ Tools & DevOps
 <p align="left">
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white" />
-  <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/jira-0A0FFF?style=for-the-badge&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
+  <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
 
 ---
 
-# 📊 GitHub Stats
+## ⭐ Featured Projects
+
+<!-- Replace with your real projects. Pin your best 6 repos on your profile too! -->
+
+| Project | Description | Tech |
+|---|---|---|
+| 📊 **[Project Name](link)** | Short description: what problem it solves and the result | Python · Pandas · Power BI |
+| 🤖 **[Project Name](link)** | Short description: model, dataset, metric achieved | Python · scikit-learn |
+| 🗄️ **[Project Name](link)** | Short description: architecture, what it does | Java · Spring · PostgreSQL |
+
+---
+
+## 📈 GitHub Stats
+
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AndreaGallo21&theme=dark&show_icons=true&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreaGallo21&theme=dark&layout=compact&langs_count=6" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AndreaGallo21&theme=radical&show_icons=true&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreaGallo21&theme=radical&layout=compact&langs_count=6" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AndreaGallo21&theme=dark" />
+  <img src="https://streak-stats.demolab.com/?user=AndreaGallo21&theme=radical" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AndreaGallo21&theme=react-dark&bg_color=0d1117&color=ff69b4&line=ffb7c5&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
 
 ---
 
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=AndreaGallo21&color=blue" alt="Views" />
+## 🌱 Learning Roadmap
+
+- [x] Python, SQL and relational databases
+- [x] Data analysis with Pandas & visualization
+- [ ] Machine Learning with scikit-learn
+- [ ] Deep Learning (PyTorch)
+- [ ] NLP and LLM applications
+- [ ] MLOps & model deployment
+
+---
+
+> 💭 *"Without data, you're just another person with an opinion."* — W. Edwards Deming
+
+<p align="center">
+  <img src="./assets/sakura.gif" width="200" alt="Sakura" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AndreaGallo21&color=ff69b4&style=flat-square" alt="Views" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb7c5&height=120&section=footer" width="100%" />
 </p>
