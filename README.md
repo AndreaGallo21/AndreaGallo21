@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Passionate+about+Data+and+AI;Turning+data+into+decisions;Building+scalable+data-driven+solutions" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+10th+Term;Passionate+about+Data+and+AI;Turning+data+into+decisions;Building+scalable+data-driven+solutions" alt="Typing animation" />
 </p>
 
 <!-- Sube tu GIF a assets/sakura.gif y quita los comentarios:
@@ -34,7 +34,18 @@ I build software that creates value through **Business Intelligence**, data anal
 - 🏗️ **Currently working on:** Backend architectures and data-driven solutions
 - 🎯 **Career goal:** Data Analyst → Data Scientist / AI Engineer
 - 🌱 **Next on my list:** MLOps, NLP and LLM-based applications
+- 💼 **Open to:** Internships and junior roles in Data / BI / AI
 - 💬 **Ask me about:** Python, SQL, BI dashboards, Java backend
+
+---
+
+## ⭐ Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| 🛡️ **[fraud-guard-engine](https://github.com/AndreaGallo21/fraud-guard-engine)** | Real-time fraud detection system for financial transactions | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| 📱 **[StudyTracker](https://github.com/AndreaGallo21/StudyTracker)** | Android app for academic organization | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| 🎮 **[Dayko-s-Quest](https://github.com/AndreaGallo21/Dayko-s-Quest)** | Game project built with Godot | ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white) |
 
 ---
 
@@ -64,6 +75,7 @@ I build software that creates value through **Business Intelligence**, data anal
 <p align="left">
   <img src="https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+  <img src="https://img.shields.io/badge/kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/c%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -71,6 +83,7 @@ I build software that creates value through **Business Intelligence**, data anal
   <img src="https://img.shields.io/badge/react-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/php-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
 </p>
 
 ### 🛠️ Tools & DevOps
@@ -82,18 +95,6 @@ I build software that creates value through **Business Intelligence**, data anal
   <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
   <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
-
----
-
-## ⭐ Featured Projects
-
-<!-- Reemplaza con tus proyectos reales. Fija tus 6 mejores repos en tu perfil también. -->
-
-| Project | Description | Tech |
-|---|---|---|
-| 📊 **[Project Name](link)** | Short description: what problem it solves and the result | Python · Pandas · Power BI |
-| 🤖 **[Project Name](link)** | Short description: model, dataset, metric achieved | Python · scikit-learn |
-| 🗄️ **[Project Name](link)** | Short description: architecture, what it does | Java · Spring · PostgreSQL |
 
 ---
 
