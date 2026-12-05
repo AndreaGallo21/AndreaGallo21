@@ -26,7 +26,7 @@
 
 ## 🌸 About Me
 
-Hi! I'm a **Software Engineering student (8th term)** with a deep passion for **Data and Artificial Intelligence**. I love turning raw data into insights, and insights into real decisions.
+Hi! I'm a **Software Engineering student (10th term)** with a deep passion for **Data and Artificial Intelligence**. I love turning raw data into insights, and insights into real decisions.
 
 I build software that creates value through **Business Intelligence**, data analysis and the optimization of complex processes, always applying agile methodologies.
 
