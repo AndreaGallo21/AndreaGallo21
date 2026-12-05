@@ -1,17 +1,17 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb7c5&height=220&section=header&text=Andrea%20G.&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Andrea%20Gallo&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=58&descSize=20" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=FF69B4&center=true&vCenter=true&width=650&lines=🌸+Software+Engineering+Student+(8th+term);📊+Passionate+about+Data+%26+Artificial+Intelligence;🤖+Turning+data+into+decisions;🚀+Building+scalable+data-driven+solutions" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Passionate+about+Data+and+AI;Turning+data+into+decisions;Building+scalable+data-driven+solutions" alt="Typing animation" />
 </p>
 
+<!-- Sube tu GIF a assets/sakura.gif y quita los comentarios:
 <p align="center">
   <img src="./assets/sakura.gif" width="300" alt="Sakura petals" />
 </p>
+-->
 
 <p align="center">
   <a href="https://linkedin.com/in/andrea-g-97b289287" target="_blank">
@@ -87,7 +87,7 @@ I build software that creates value through **Business Intelligence**, data anal
 
 ## ⭐ Featured Projects
 
-<!-- Replace with your real projects. Pin your best 6 repos on your profile too! -->
+<!-- Reemplaza con tus proyectos reales. Fija tus 6 mejores repos en tu perfil también. -->
 
 | Project | Description | Tech |
 |---|---|---|
@@ -127,14 +127,16 @@ I build software that creates value through **Business Intelligence**, data anal
 
 > 💭 *"Without data, you're just another person with an opinion."* — W. Edwards Deming
 
+<!-- Sube tu GIF a assets/sakura.gif y quita los comentarios:
 <p align="center">
   <img src="./assets/sakura.gif" width="200" alt="Sakura" />
 </p>
+-->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AndreaGallo21&color=ff69b4&style=flat-square" alt="Views" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb7c5&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" />
 </p>
